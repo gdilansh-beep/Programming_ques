@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/gdilansh-beep/Programming_ques/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/gdilansh-beep/Programming_ques/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/gdilansh-beep/Programming_ques/tree/master/0091-decode-ways) |
+| [0151-reverse-words-in-a-string](https://github.com/gdilansh-beep/Programming_ques/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/gdilansh-beep/Programming_ques/tree/master/0171-excel-sheet-column-number) |
 | [0336-palindrome-pairs](https://github.com/gdilansh-beep/Programming_ques/tree/master/0336-palindrome-pairs) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/gdilansh-beep/Programming_ques/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -166,4 +167,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/gdilansh-beep/Programming_ques/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0151-reverse-words-in-a-string](https://github.com/gdilansh-beep/Programming_ques/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->

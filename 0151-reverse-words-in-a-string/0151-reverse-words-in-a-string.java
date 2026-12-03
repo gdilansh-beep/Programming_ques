@@ -1,17 +1,38 @@
 class Solution {
     public String reverseWords(String s) {
-        String[] arr = s.trim().split("\\s+");
+        char[] arr = s.toCharArray();
+        int n = arr.length;
 
-        String ans = "";
+        reverse(arr, 0, n - 1);
 
-        for (int i = arr.length - 1; i >= 0; i--) {
-            ans += arr[i];
+        int i = 0, j = 0;
 
-            if (i != 0) {
-                ans += " ";
+        while (i < n) {
+            while (i < n && arr[i] == ' ') i++;
+
+            if (i >= n) break;
+
+            if (j > 0) arr[j++] = ' ';
+
+            int start = j;
+
+            while (i < n && arr[i] != ' ') {
+                arr[j++] = arr[i++];
             }
+
+            reverse(arr, start, j - 1);
         }
 
-        return ans;
+        return new String(arr, 0, j);
+    }
+
+    private void reverse(char[] arr, int left, int right) {
+        while (left < right) {
+            char temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+            left++;
+            right--;
+        }
     }
 }

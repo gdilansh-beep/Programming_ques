@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/gdilansh-beep/Programming_ques/tree/master/0643-maximum-average-subarray-i) |
 | [0735-asteroid-collision](https://github.com/gdilansh-beep/Programming_ques/tree/master/0735-asteroid-collision) |
+| [0881-boats-to-save-people](https://github.com/gdilansh-beep/Programming_ques/tree/master/0881-boats-to-save-people) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/gdilansh-beep/Programming_ques/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/gdilansh-beep/Programming_ques/tree/master/0368-largest-divisible-subset) |
+| [0881-boats-to-save-people](https://github.com/gdilansh-beep/Programming_ques/tree/master/0881-boats-to-save-people) |
 ## Backtracking
 |  |
 | ------- |
@@ -168,4 +170,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/gdilansh-beep/Programming_ques/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0151-reverse-words-in-a-string](https://github.com/gdilansh-beep/Programming_ques/tree/master/0151-reverse-words-in-a-string) |
+| [0881-boats-to-save-people](https://github.com/gdilansh-beep/Programming_ques/tree/master/0881-boats-to-save-people) |
+## Greedy
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/gdilansh-beep/Programming_ques/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/gdilansh-beep/Programming_ques/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->

@@ -1,13 +1,13 @@
 class Solution {
     public int sumOddLengthSubarrays(int[] arr) {
         int sum = 0;
+        int n = arr.length;
 
-        for (int i = 0; i < arr.length; i++) {
-            for (int j = i; j < arr.length; j += 2) {
-                for (int k = i; k <= j; k++) {
-                    sum += arr[k];
-                }
-            }
+        for (int i = 0; i < n; i++) {
+            int total = (i + 1) * (n - i);
+            int odd = (total + 1) / 2;
+
+            sum += arr[i] * odd;
         }
 
         return sum;

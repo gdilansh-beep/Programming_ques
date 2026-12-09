@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0384-shuffle-an-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0384-shuffle-an-array) |
 | [0496-next-greater-element-i](https://github.com/gdilansh-beep/Programming_ques/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/gdilansh-beep/Programming_ques/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/gdilansh-beep/Programming_ques/tree/master/0643-maximum-average-subarray-i) |
 | [0735-asteroid-collision](https://github.com/gdilansh-beep/Programming_ques/tree/master/0735-asteroid-collision) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0336-palindrome-pairs](https://github.com/gdilansh-beep/Programming_ques/tree/master/0336-palindrome-pairs) |
 | [0496-next-greater-element-i](https://github.com/gdilansh-beep/Programming_ques/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/gdilansh-beep/Programming_ques/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Sliding Window
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/gdilansh-beep/Programming_ques/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/gdilansh-beep/Programming_ques/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |

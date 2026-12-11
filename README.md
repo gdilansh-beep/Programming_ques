@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/gdilansh-beep/Programming_ques/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 ## Math
 |  |
 | ------- |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 ## Stack
 |  |
 | ------- |

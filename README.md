@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
+| [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
 ## Math
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/gdilansh-beep/Programming_ques/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/0525-contiguous-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
 ## Sliding Window
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
+| [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
 ## Stack
 |  |
 | ------- |

@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 | [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
+| [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
 ## Math
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/gdilansh-beep/Programming_ques/tree/master/0079-word-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/gdilansh-beep/Programming_ques/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 | [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
+| [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
 ## Stack
 |  |
 | ------- |

@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 | [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
 | [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 ## Math
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/gdilansh-beep/Programming_ques/tree/master/0304-range-sum-query-2d-immutable) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 ## Simulation
 |  |
 | ------- |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1664-ways-to-make-a-fair-array](https://github.com/gdilansh-beep/Programming_ques/tree/master/1664-ways-to-make-a-fair-array) |
 | [2615-sum-of-distances](https://github.com/gdilansh-beep/Programming_ques/tree/master/2615-sum-of-distances) |
 | [2906-construct-product-matrix](https://github.com/gdilansh-beep/Programming_ques/tree/master/2906-construct-product-matrix) |
+| [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/gdilansh-beep/Programming_ques/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 ## Stack
 |  |
 | ------- |
